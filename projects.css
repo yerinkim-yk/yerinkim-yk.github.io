@@ -145,5 +145,6 @@ summary:focus-visible, .case-links a:focus-visible { outline: 2px solid var(--ac
  .mini-grid { grid-template-columns: 1fr; gap: 14px; }
 }
 .additional-projects .simulation-toggle { scroll-margin-top: 30px; }
+.project-case .project-meta { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
 .project-case .card-tags { margin-top: 16px; }
 .project-case .card-tags li { background: #e9f0ed; }

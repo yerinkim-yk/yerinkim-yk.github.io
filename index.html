@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link rel="stylesheet" href="styles.css?v=67">
     <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yerin Kim">
   <meta property="og:title" content="Yerin Kim | Georgia Tech">
@@ -46,15 +46,94 @@
         </div>
 
         <div class="hero-copy">
-          <p class="research-statement">My research focuses on autonomous decision-making under external observation, where control policies influence both system behavior and observer inference.</p>
-          <p>I integrate control theory, optimization, and inference to develop decision-making methods for multi-agent systems. My work on deception and inference-aware control incorporates the observer’s inference into policy synthesis and controller design, enabling autonomous systems to achieve their control objectives while strategically shaping the information conveyed through their behavior.</p>
-          <p class="contact-links">
-            <a href="mailto:yerinkim@gatech.edu">Email</a>
-            <a href="https://scholar.google.com/citations?user=Wx4iFFQAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
-            <a href="https://github.com/yerinkim-yk" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/yerinkimyk" target="_blank" rel="noreferrer">LinkedIn</a>
-          </p>
+          <div class="hero-body">
+            <p class="research-statement">I study how autonomous systems should act <span class="stmt-line">when their behavior also shapes what others infer.</span></p>
+            <div class="hero-text">
+            <p>My research develops inference-aware decision-making and control methods, drawing on Markov decision processes, inverse reinforcement learning, optimal control, and sequential hypothesis testing. Deception is a central problem in my Ph.D. work. In this setting, a system deliberately shapes what an observer infers from its behavior, and I derive bounds on what this costs in task performance.</p>
+            <p>My background spans modeling and control of physical systems in naval architecture, an offline reinforcement learning recommender deployed in production at Blux, and robotic perception at ABB Robotics. These experiences inform my broader interest in connecting the mathematical foundations of decision-making with how autonomous systems perceive, learn, and act in the real world.</p>
+            <p class="contact-links">
+              <a href="mailto:yerinkim@gatech.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=Wx4iFFQAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+              <a href="https://github.com/yerinkim-yk" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/yerinkimyk" target="_blank" rel="noreferrer">LinkedIn</a>
+            </p>
+            </div>
+            <figure class="hero-fig">
+              <p class="hf-title"><span>Actions change the world.</span> <span class="hf-title-accent">They also change how others understand it.</span></p>
+              <svg viewBox="0 0 340 272" role="img" aria-labelledby="hf-title">
+                <title id="hf-title">One action, two consequences: an action u_t changes the physical state from x_t to x_t+1 and the observer's belief from b_t to b_t+1.</title>
+                <g class="hf-robot">
+                  <line class="hf-ground" x1="118" y1="72" x2="222" y2="72"/>
+                  <rect class="hf-fill" x="136" y="64" width="40" height="8" rx="2"/>
+                  <path class="hf-link" d="M156 62 L140 34 L170 12 L198 28"/>
+                  <path class="hf-thin" d="M198 28 V40 M191 47 V41 H205 V47"/>
+                  <rect class="hf-fill" x="191" y="58" width="14" height="14" rx="2"/>
+                  <circle class="hf-joint" cx="156" cy="62" r="4.5"/><circle class="hf-joint" cx="140" cy="34" r="4.5"/><circle class="hf-joint" cx="170" cy="12" r="4.5"/><circle class="hf-joint" cx="198" cy="28" r="4.5"/>
+                </g>
+                <text class="hf-action" x="170" y="101" text-anchor="middle">Action <tspan class="hf-math hf-strong">u</tspan><tspan class="hf-math hf-sub" dy="4">t</tspan></text>
+                <path class="hf-line" d="M170 113 V128 M80 128 H260 M80 128 V150 M260 128 V150 M75 145 L80 150 L85 145 M255 145 L260 150 L265 145"/>
+                <rect class="hf-ghost" x="44" y="186" width="18" height="18" rx="2"/>
+                <path class="hf-dash" d="M53 183 C55 168 76 170 95 170"/>
+                <path class="hf-line" d="M90 166 L95 170 L90 174"/>
+                <rect class="hf-fill" x="100" y="159" width="22" height="22" rx="3"/>
+                <path class="hf-base" d="M211 204 H246 M275 204 H310"/>
+                <rect class="hf-bar-old" x="215" y="188" width="7" height="16"/><rect class="hf-bar-old" x="225" y="176" width="7" height="28"/><rect class="hf-bar-old" x="235" y="192" width="7" height="12"/>
+                <path class="hf-line" d="M251 190 H273 M268 186 L273 190 L268 194"/>
+                <rect class="hf-bar" x="279" y="197" width="7" height="7"/><rect class="hf-bar" x="289" y="191" width="7" height="13"/><rect class="hf-bar" x="299" y="170" width="7" height="34"/>
+                <text class="hf-label" x="80" y="240" text-anchor="middle">Physical state</text>
+                <text class="hf-label" x="260" y="240" text-anchor="middle">Observer’s belief</text>
+                <text class="hf-math" x="80" y="264" text-anchor="middle">x<tspan class="hf-sub" dy="4">t</tspan><tspan dy="-4"> → x</tspan><tspan class="hf-sub" dy="4">t+1</tspan></text>
+                <text class="hf-math" x="260" y="264" text-anchor="middle">b<tspan class="hf-sub" dy="4">t</tspan><tspan dy="-4"> → b</tspan><tspan class="hf-sub" dy="4">t+1</tspan></text>
+              </svg>
+            </figure>
+          </div>
         </div>
+      </section>
+
+      <section id="approach" class="section perspectives-section" aria-labelledby="map-heading">
+        <div class="section-heading">
+          <h2 id="map-heading">One research question, multiple technical perspectives</h2>
+        </div>
+        <figure class="research-figure">
+          <div class="fg-grid">
+          <div class="fg-top">
+            <p class="fg-top-title">Building Real-World Systems <span class="fg-org">(Blux, ABB Robotics)</span></p>
+            <p class="fg-top-tags"><span>Production ML deployment&nbsp;·</span> <span>A/B testing&nbsp;·</span> <span>Robotic perception pipelines</span></p>
+          </div>
+          <div class="fg-spine" aria-hidden="true"></div>
+          <div class="fg-node fg-tl">
+            <h3>Control</h3>
+            <p class="fg-node-sub">Acting reliably under dynamics</p>
+            <ul><li><a href="projects#lq">Deceptive LQ control</a></li><li><a href="projects#floating-crane">Floating-crane MPC</a></li></ul>
+          </div>
+          <div class="fg-node fg-bl">
+            <h3>Learning</h3>
+            <p class="fg-node-sub">Learning from behavioral data</p>
+            <ul><li><a href="projects#sequential">Inverse reinforcement learning</a></li><li><a href="cv#blux">Offline RL for recommendation</a> <span class="fg-org">(Blux)</span></li></ul>
+          </div>
+          <div class="fg-join fg-join-l" aria-hidden="true"><svg viewBox="0 0 56 100" preserveAspectRatio="none"><path d="M10 25 L32 50 L50 50"/><path d="M10 75 L32 50"/></svg></div>
+          <div class="fg-core">
+            <p class="fg-core-sub">Inference&#8209;aware decision&#8209;making</p>
+            <p class="fg-core-title">How should autonomous systems act <span class="fg-break">when their behavior also shapes</span> <span class="fg-break">what others infer?</span></p>
+          </div>
+          <div class="fg-join fg-join-r" aria-hidden="true"><svg viewBox="0 0 56 100" preserveAspectRatio="none"><path d="M46 25 L24 50 L6 50"/><path d="M46 75 L24 50"/></svg></div>
+          <div class="fg-node fg-tr">
+            <h3>Optimization</h3>
+            <p class="fg-node-sub">Making principled trade-offs</p>
+            <ul><li><a href="projects#sequential">Regularized policy optimization</a></li><li><a href="projects#distributed-svm">Distributed SVM</a></li></ul>
+          </div>
+          <div class="fg-node fg-br">
+            <h3>Perception</h3>
+            <p class="fg-node-sub">Interpreting the physical world</p>
+            <ul><li><a href="cv#abb">Robot vision</a> <span class="fg-org">(ABB Robotics)</span></li><li><a href="projects#graph-slam">LiDAR graph-based SLAM</a></li></ul>
+          </div>
+          <div class="fg-mbracket" aria-hidden="true"><svg viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M25 0V16M75 0V16M25 16H75M50 16V40"/></svg></div>
+          <div class="fg-vision">
+            <p class="fg-vision-title">Toward Principled Autonomy under Uncertainty and Interaction</p>
+            <p class="fg-pillars"><span><b>Perceive</b> under uncertainty</span><span><b>Reason</b> about other agents</span><span><b>Act</b> under constraints</span></p>
+          </div>
+          </div>
+        </figure>
       </section>
 
       <section id="research" class="section research-section" aria-labelledby="research-heading">
@@ -180,16 +259,16 @@
             <article class="compact-entry">
               <img class="company-logo abb" src="assets/abb-logo.svg" alt="ABB logo">
               <div><h4>ABB Robotics · Agentic AI Intern</h4><p>AI Robotics Lab · May–Aug 2026</p>
-              <p class="industry-summary">Robotic perception &amp; computer vision · Vision model training &amp; benchmarking · V-JEPA 2–based early failure detection</p></div>
+              <p class="industry-summary">Built a live-camera perception pipeline for robotic pick&#8209;and&#8209;place, benchmarked specialized and foundation vision models, and ran a proof&#8209;of&#8209;concept study of V&#8209;JEPA&nbsp;2 for early failure detection.</p></div>
             </article>
             <article class="compact-entry">
               <img class="company-logo" src="assets/blux-logo.svg" alt="Blux logo">
               <div><h4>Blux · ML Engineer &amp; Project Manager</h4><p>Jul 2022–Jun 2023</p>
-              <p class="industry-summary">Offline RL–based personalized recommendation · Project management</p></div>
+              <p class="industry-summary">Built a Transformer-based offline RL recommender that achieved a statistically significant increase in purchase conversion in client-run A/B tests, and led delivery from data collection to deployment.</p></div>
             </article>
             <article class="compact-entry">
               <img class="company-logo dsme" src="assets/dsme-logo.png" alt="DSME logo">
-              <div><h4>DSME · R&amp;D Intern</h4><p>Jul 2020</p><p class="industry-summary">A* path planning and risk-triggered replanning for autonomous ships</p></div>
+              <div><h4>DSME · R&amp;D Intern</h4><p>Jul 2020</p><p class="industry-summary">A* path planning and risk-triggered replanning for autonomous ships.</p></div>
             </article>
           </div>
           <div>
@@ -200,7 +279,7 @@
             </article>
             <article class="compact-entry education-entry">
               <img class="school-logo" src="assets/snu-logo.png" alt="Seoul National University logo">
-              <div><h4>Seoul National University</h4><p>B.S., Naval Architecture and Ocean Engineering · Minor in Science and Technology Studies · 2017–2022</p><p>Summa cum laude, ranked 1st in the department’s graduating class</p><p>Overall GPA: 4.09/4.30 · Major GPA: 4.17/4.30</p></div>
+              <div><h4>Seoul National University</h4><p>B.S., Naval Architecture and Ocean Engineering · Minor in Science and Technology Studies · 2017–2022</p><p>Graduated 1st in the department (Summa Cum Laude)</p><p>Overall GPA: 4.09/4.30 · Major GPA: 4.17/4.30</p></div>
             </article>
             <article class="compact-entry education-entry">
               <img class="school-logo" src="assets/rutgers-logo.png" alt="Rutgers University logo">

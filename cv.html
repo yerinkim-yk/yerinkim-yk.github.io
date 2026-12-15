@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yerin Kim is a Ph.D. student in Electrical and Computer Engineering at Georgia Tech. Research in autonomous decision-making, control, optimization, and robotics.">
+  <meta name="description" content="Yerin Kim is a Ph.D. student in Electrical and Computer Engineering at Georgia Tech. Research in inference-aware decision-making, control, optimization, and robotics.">
   <meta name="theme-color" content="#ffffff">
 
 
@@ -11,8 +11,8 @@
   <title>Yerin Kim | CV</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231d5d91'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='white'%3EYK%3C/text%3E%3C/svg%3E">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="cv.css">
+    <link rel="stylesheet" href="styles.css?v=67">
+    <link rel="stylesheet" href="cv.css?v=2">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yerin Kim">
   <meta property="og:title" content="Yerin Kim | CV">
@@ -44,8 +44,13 @@
         <div class="profile-identity">
           <p class="page-label">Curriculum Vitae</p>
           <h1 id="name">Yerin Kim</h1>
-          <p class="position">Ph.D. Student · Electrical &amp; Computer Engineering · Georgia Institute of Technology<br>Research interests: Autonomous Decision-Making, Control, Optimization, and Robotics</p>
+          <p class="position">Ph.D. Student · Electrical &amp; Computer Engineering · Georgia Institute of Technology<br>Research interests: Inference-Aware Decision-Making, Control, Optimization, and Robotics</p>
           <div class="profile-links" aria-label="Contact and profiles"><a href="mailto:yerinkim@gatech.edu">Email</a><a href="https://scholar.google.com/citations?user=Wx4iFFQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://github.com/yerinkim-yk" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/yerinkimyk" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+          <p class="cv-print-contact"><a href="mailto:yerinkim@gatech.edu">yerinkim@gatech.edu</a> · <a href="https://yerinkim-yk.github.io/">Website</a> · <a href="https://scholar.google.com/citations?user=Wx4iFFQAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/yerinkim-yk">GitHub</a> · <a href="https://www.linkedin.com/in/yerinkimyk">LinkedIn</a></p>
+          <div class="cv-docs">
+            <a class="cv-pdf" href="Yerin_Kim_CV.pdf" download>CV (PDF)</a><a class="cv-pdf" href="Yerin_Kim_Resume.pdf" download>Resume (PDF)</a>
+            <p class="cv-updated">Last updated <time class="cv-updated-date" datetime="2026-12-15">December 15, 2026</time></p>
+          </div>
         </div>
       </div>
     </section>
@@ -56,7 +61,7 @@
         <div class="education-content">
         <div class="entry-heading"><h3>Georgia Institute of Technology <span class="location">· Atlanta, Georgia</span></h3><p class="entry-date">Aug 2023–present</p></div>
         <p>Ph.D. in Electrical and Computer Engineering</p>
-        <p class="entry-meta">Graduate Research Assistant, <a href="https://corelab.ece.gatech.edu/" target="_blank" rel="noopener noreferrer">CORE Lab</a> · Advisor: <a href="https://ece.gatech.edu/directory/matthew-hale" target="_blank" rel="noopener noreferrer">Prof. Matthew Hale</a></p>
+        <p class="entry-meta">Graduate Research Assistant, <a href="https://corelab.ece.gatech.edu/" target="_blank" rel="noopener noreferrer">CORE Lab</a> · Advisor: <a href="https://ece.gatech.edu/directory/matthew-hale" target="_blank" rel="noopener noreferrer">Prof. Matthew Hale</a> · May 2024–present</p>
         <p class="entry-meta">Overall GPA: 4.0/4.0</p>
         </div>
       </article>
@@ -64,7 +69,7 @@
         <div class="education-content">
         <div class="entry-heading"><h3>Seoul National University <span class="location">· Seoul, South Korea</span></h3><p class="entry-date">Mar 2017–Aug 2022</p></div>
         <p>B.S. in Naval Architecture and Ocean Engineering<br>Minor in Science and Technology Studies</p>
-        <p class="entry-meta">Summa cum laude, ranked 1st in the department’s graduating class (GPA: 4.09/4.30 · Major GPA: 4.17/4.30)</p>
+        <p class="entry-meta">Graduated 1st in the department (Summa Cum Laude) · Overall GPA: 4.09/4.30 · Major GPA: 4.17/4.30</p>
         </div>
       </article>
       <article class="education-entry">
@@ -213,7 +218,7 @@
 
     <section class="section" id="work" aria-labelledby="work-heading">
       <h2 id="work-heading">Industry Experience</h2>
-      <article class="experience-entry company-entry">
+      <article class="experience-entry company-entry" id="abb">
         <div class="company-content">
         <div class="entry-heading"><h3>ABB Robotics</h3><p class="entry-date">May–Aug 2026</p></div>
         <p class="entry-role">Agentic AI Intern (Robotics Perception &amp; Computer Vision), AI Robotics Lab <span class="location">· Milpitas, CA</span></p>
@@ -225,7 +230,7 @@
         </ul>
         </div>
       </article>
-      <article class="experience-entry company-entry">
+      <article class="experience-entry company-entry" id="blux">
         <div class="company-content">
         <div class="entry-heading"><h3>Blux</h3><p class="entry-date">Jul 2022–Jun 2023</p></div>
         <p class="entry-role">ML Engineer &amp; Project Manager <span class="location">· Seoul, South Korea</span></p>
@@ -252,12 +257,12 @@
     <section class="section" id="skills" aria-labelledby="skills-heading">
       <h2 id="skills-heading">Skills</h2>
       <dl class="skills-list">
-        <div><dt>Programming</dt><dd>Python, C#, MATLAB</dd></div>
-        <div><dt>Libraries &amp; tools</dt><dd>PyTorch, TensorFlow, OpenCV, GTSAM, Webots, AWS, Git, Linux</dd></div>
+        <div><dt>Control &amp; decision-making</dt><dd>MDPs, multi-agent systems, policy optimization, optimal control, MPC, sequential hypothesis testing</dd></div>
+        <div><dt>Optimization</dt><dd>Convex optimization, distributed optimization</dd></div>
         <div><dt>Machine learning</dt><dd>RL, offline RL, IRL, Transformers, computer vision</dd></div>
-        <div><dt>Control &amp; decision-making</dt><dd>Multi-agent systems, MDPs, policy optimization, optimal control, MPC</dd></div>
-        <div><dt>Optimization</dt><dd>Convex optimization, distributed optimization, CVXPY, Gurobi</dd></div>
         <div><dt>Robotics</dt><dd>Path planning, SLAM, perception</dd></div>
+        <div><dt>Programming</dt><dd>Python, C#, MATLAB</dd></div>
+        <div><dt>Libraries &amp; tools</dt><dd>PyTorch, TensorFlow, OpenCV, GTSAM, CVXPY, Gurobi, Webots, AWS, Git, Linux</dd></div>
       </dl>
     </section>
 
@@ -320,6 +325,16 @@
         <div class="entry-heading"><h3>Visiting Engineering Volunteers</h3><p class="entry-date">Aug 2017</p></div>
         <p class="entry-role">Organizer &amp; Mentor <span class="location">· Goseong, South Korea</span></p>
         <p>Organized a volunteer program introducing science and engineering to 60+ underrepresented students, from building mini motor boats with elementary students to introducing engineering majors to high school students.</p>
+      </article>
+    </section>
+
+    <section class="section" id="service" aria-labelledby="service-heading">
+      <h2 id="service-heading">Academic Service</h2>
+      <article class="experience-entry service-entry">
+        <div class="entry-heading"><h3>Reviewer <span class="service-venue">· IEEE Control Systems Letters (L-CSS)</span></h3><p class="entry-date">2025</p></div>
+      </article>
+      <article class="experience-entry service-entry">
+        <div class="entry-heading"><h3>Volunteer <span class="service-venue">· IEEE International Conference on Robotics and Automation (ICRA 2025)</span> <span class="location">· Atlanta, Georgia</span></h3><p class="entry-date">May 2025</p></div>
       </article>
     </section>
 
